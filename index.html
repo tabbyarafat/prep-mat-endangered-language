@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Endangered Languages — Debate Preparation</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#16243a;--text:#edf3fb;--muted:#a8b7ca;--line:#26364d;--accent:#79d4bd;--accent2:#f2c879;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:var(--max);margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.navlinks a{color:inherit}.navlinks a:hover{color:var(--accent)}
+main{max-width:var(--max);margin:auto;padding:34px 22px 80px}
+.hero{padding:52px 0 38px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,66px);line-height:1.04;letter-spacing:-.045em;margin:16px 0}
+.lead{font-size:18px;color:var(--muted);max-width:760px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tag{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--muted)}
+.notice{margin-top:24px;padding:15px 18px;background:#142b31;border:1px solid #28534e;border-radius:12px;color:#d7f5ed}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:34px;margin-top:34px}
+aside{position:sticky;top:82px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+aside strong{display:block;margin-bottom:10px;font-size:13px;color:var(--accent)}
+aside a{display:block;padding:6px 0;color:var(--muted);font-size:13px}
+section{margin:0 0 42px;scroll-margin-top:92px}
+h2{font-size:27px;line-height:1.2;margin:0 0 18px;letter-spacing:-.025em}
+h3{font-size:18px;margin:24px 0 8px;color:var(--accent2)}
+p{margin:8px 0 14px}ul,ol{padding-left:22px}li{margin:6px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid .card{margin:0}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);background:var(--panel2)}
+td{color:#dce5f0}tr:last-child td{border-bottom:0}
+.muted{color:var(--muted)}.small{font-size:13px;color:var(--muted)}
+.callout{border-left:3px solid var(--accent2);padding:12px 16px;background:#211f1a;border-radius:0 10px 10px 0;margin:16px 0}
+.case{display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:12px 0}
+.case b{display:block;margin-bottom:4px}.case p{margin:0;color:var(--muted)}
+.checklist{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.progressline{height:8px;background:#26364d;border-radius:99px;overflow:hidden;margin:12px 0}
+#progress{height:100%;width:0;background:var(--accent);transition:width .2s}
+.checkrow{display:flex;gap:11px;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.checkrow:last-child{border:0}.checkrow input{accent-color:#79d4bd;width:17px;height:17px;margin-top:4px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}
+button{background:var(--accent);border:0;color:#09221d;border-radius:8px;padding:9px 13px;font-weight:700;cursor:pointer}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{position:relative;top:auto;max-height:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}aside strong{grid-column:1/-1}.navlinks{display:none}}
+@media(max-width:560px){main{padding:22px 15px 60px}.hero{padding:36px 0 28px}.grid{grid-template-columns:1fr}table{font-size:13px}th,td{padding:9px}.nav{padding:12px 15px}}
+@media print{header,aside,button{display:none!important}body{background:#fff;color:#111}.card,table,.checklist{background:#fff;color:#111;border-color:#bbb}td{color:#111}main{max-width:none;padding:0}.layout{display:block}.hero{padding:20px 0}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">DEBATIFY <span>PREP</span></div><nav class="navlinks"><a href="#overview">Overview</a><a href="#causes">Causes</a><a href="#bangladesh">Bangladesh</a><a href="#economics">Economics</a><a href="#policy">Policy</a><a href="#research">Research</a></nav></div></header>
+<main>
+<div class="hero" id="overview">
+<div class="eyebrow">AP Debate · Background Research</div>
+<h1>Endangered<br>Languages</h1>
+<p class="lead">A neutral preparation guide to linguistic diversity, language endangerment, cultural preservation, economics, stakeholders and policy evaluation.</p>
+<div class="tags"><span class="tag">Government + Opposition</span><span class="tag">Asian Parliamentary</span><span class="tag">10-minute speeches</span><span class="tag">5-minute reply</span><span class="tag">Bangla debate context</span></div>
+<div class="notice"><b>Preparation boundary:</b> This guide intentionally does not reveal the motion or provide proposition/opposition arguments. It builds the background knowledge needed to analyse the topic after the motion is revealed.</div>
+</div>
+<div class="layout">
+<aside><strong>CONTENTS</strong>
+<a href="#definition">01 · Definition & classification</a><a href="#causes">02 · Why languages disappear</a><a href="#importance">03 · Why languages matter</a><a href="#bangladesh">04 · Bangladesh context</a><a href="#global">05 · Global case studies</a><a href="#approaches">06 · Preservation approaches</a><a href="#economics">07 · Economics & behaviour</a><a href="#stakeholders">08 · Stakeholders</a><a href="#concepts">09 · Critical concepts</a><a href="#policy">10 · Policy evaluation</a><a href="#research">11 · Research sources</a><a href="#questions">12 · Thinking exercises</a><a href="#checklist">13 · Preparation checklist</a><a href="#ap">14 · AP preparation</a>
+</aside>
+<div>
+<section id="definition"><h2>01. What is an endangered language?</h2>
+<p>A language is endangered when its speakers are declining and the transmission of the language from one generation to the next is weakening. Speaker count alone is not enough to determine its vitality.</p>
+<div class="card"><b>Indicators to examine</b><ul><li>Are children learning the language?</li><li>Is it used at home and in everyday life?</li><li>Does it have a place in education and employment?</li><li>Do younger speakers identify with it?</li><li>Are written, recorded and digital resources available?</li></ul></div>
+<table><thead><tr><th>Classification</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Safe</td><td>Used across all generations.</td></tr><tr><td>Vulnerable</td><td>Children learn it, but its use may be limited to certain settings.</td></tr><tr><td>Definitely endangered</td><td>Children no longer learn it regularly at home.</td></tr><tr><td>Severely endangered</td><td>Mainly older generations use it.</td></tr><tr><td>Critically endangered</td><td>Very few elderly speakers remain.</td></tr><tr><td>Extinct</td><td>No living native speakers remain.</td></tr></tbody></table>
+<p class="small">Classification adapted from UNESCO's language vitality framework. Categories should be applied using evidence, not assumptions about a community.</p>
+</section>
+<section id="causes"><h2>02. Why do languages disappear?</h2><p>Language loss is usually a gradual social process, not a single event.</p>
+<table><thead><tr><th>Cause</th><th>How it works</th></tr></thead><tbody>
+<tr><td>Economic pressure</td><td>People may prioritise dominant languages for jobs and business.</td></tr><tr><td>Urbanisation</td><td>Migration can reduce opportunities to use a community language.</td></tr><tr><td>Education systems</td><td>Schools may provide limited support for minority languages.</td></tr><tr><td>Social stigma</td><td>Speakers may associate their language with lower status.</td></tr><tr><td>Globalisation</td><td>National and international languages gain wider reach.</td></tr><tr><td>Intergenerational gap</td><td>Parents may raise children primarily in another language.</td></tr><tr><td>Digital exclusion</td><td>Some languages have limited online content and technological support.</td></tr><tr><td>Political marginalisation</td><td>Some communities have limited representation in public institutions.</td></tr></tbody></table>
+<div class="callout"><b>Important distinction:</b> Multilingualism does not automatically destroy languages. The risk emerges when learning or using one language displaces the transmission and everyday use of another.</div>
+</section>
+<section id="importance"><h2>03. Why do languages matter?</h2>
+<div class="grid">
+<div class="card"><h3>Cultural identity</h3><p>Languages carry oral histories, songs, proverbs, stories, traditions and a sense of collective belonging. Translation may not preserve every cultural meaning.</p></div>
+<div class="card"><h3>Traditional knowledge</h3><p>Local knowledge about plants, agriculture, fishing, weather and ecosystems may be encoded in language and transmitted orally. Such knowledge should not automatically be treated as scientifically verified.</p></div>
+<div class="card"><h3>Psychological impact</h3><p>Language exclusion can contribute to cultural alienation, identity tension, intergenerational disconnection and social exclusion. Effects vary by individual and context.</p></div>
+<div class="card"><h3>Linguistic diversity</h3><p>Languages represent distinct systems of expression and communication. Their loss can reduce humanity's record of experience, oral history and knowledge.</p></div>
+</div></section>
+<section id="bangladesh"><h2>04. Bangladesh context</h2><p>Bangladesh is linguistically diverse. Bengali is the dominant national language, while multiple ethnic and Indigenous communities use other languages.</p>
+<table><thead><tr><th>Community</th><th>Associated language</th></tr></thead><tbody>
+<tr><td>Chakma</td><td>Chakma</td></tr><tr><td>Marma</td><td>Marma</td></tr><tr><td>Tripura</td><td>Kokborok</td></tr><tr><td>Garo</td><td>Garo</td></tr><tr><td>Khasi</td><td>Khasi</td></tr><tr><td>Santal</td><td>Santali</td></tr><tr><td>Mro</td><td>Mro</td></tr><tr><td>Hajong</td><td>Hajong</td></tr><tr><td>Kurukh</td><td>Kurukh</td></tr></tbody></table>
+<div class="card"><b>Three contextual dimensions</b><ol><li><b>Education:</b> The language of instruction may differ from the language children use at home.</li><li><b>Migration:</b> Education and employment-related movement can change language-use patterns.</li><li><b>Representation:</b> Some languages have limited visibility in administration, media and digital spaces.</li></ol></div>
+<div class="callout"><b>Research caution:</b> The language situation differs across communities. Do not describe all minority languages in Bangladesh as equally endangered.</div>
+</section>
+<section id="global"><h2>05. Global case studies</h2>
+<div class="case"><div><b>New Zealand — Māori</b><p>Community-based early childhood education, immersion education and institutional support have contributed to revitalisation efforts.</p></div></div>
+<div class="case"><div><b>Hawaii — Hawaiian</b><p>Language immersion schools and reintroduction into education are notable parts of revitalisation efforts.</p></div></div>
+<div class="case"><div><b>Wales — Welsh</b><p>Education, broadcasting, public services and institutional recognition have supported wider use.</p></div></div>
+<div class="case"><div><b>Ireland — Irish</b><p>State recognition and education support coexist with continuing challenges around everyday use.</p></div></div>
+<div class="callout"><b>Comparative lesson:</b> Recognition, documentation and education can help, but none alone guarantees a language will remain in everyday use. Intergenerational transmission matters.</div>
+</section>
+<section id="approaches"><h2>06. Language preservation approaches</h2>
+<table><thead><tr><th>Approach</th><th>Purpose</th><th>Possible limitation</th></tr></thead><tbody>
+<tr><td>Mother-tongue education</td><td>Support children in learning through their language.</td><td>Shortage of trained teachers and materials.</td></tr><tr><td>Documentation</td><td>Record vocabulary, grammar, stories and usage.</td><td>Documentation is not the same as everyday use.</td></tr><tr><td>Digital archives</td><td>Make language resources accessible online.</td><td>Unequal internet and technology access.</td></tr><tr><td>Community programmes</td><td>Increase local participation and practice.</td><td>Need for sustained funding and ownership.</td></tr><tr><td>Broadcasting</td><td>Increase visibility and listening opportunities.</td><td>Audience reach may be limited.</td></tr><tr><td>Public recognition</td><td>Improve status and institutional visibility.</td><td>Recognition does not guarantee daily use.</td></tr><tr><td>Intergenerational learning</td><td>Connect children with older speakers.</td><td>Requires time and family participation.</td></tr><tr><td>Economic opportunities</td><td>Create practical settings where the language is useful.</td><td>Demand and viability may be limited.</td></tr></tbody></table>
+</section>
+<section id="economics"><h2>07. Economics and social behaviour</h2>
+<table><thead><tr><th>Concept</th><th>Relevance</th></tr></thead><tbody>
+<tr><td>Opportunity cost</td><td>What time, income or other opportunities might a person give up to learn or use a language?</td></tr><tr><td>Human capital</td><td>How do language skills affect education and employment?</td></tr><tr><td>Externalities</td><td>Language loss can affect people beyond the individual speaker.</td></tr><tr><td>Public goods</td><td>Preserving cultural heritage can create benefits for wider society.</td></tr><tr><td>Market failure</td><td>Markets may not fully value cultural and social benefits.</td></tr><tr><td>Social norms</td><td>Status and social expectations shape language choices.</td></tr><tr><td>Collective action</td><td>Language continuity may require coordinated community participation.</td></tr><tr><td>Intergenerational investment</td><td>Present action can preserve cultural resources for future generations.</td></tr></tbody></table>
+<div class="card"><h3>Individual rationality ≠ collective welfare</h3><p>A person may rationally prioritise a dominant language because it offers better access to jobs or education. The long-term consequences for a whole community may be different. Analyse both levels rather than assuming they always align.</p></div>
+</section>
+<section id="stakeholders"><h2>08. Stakeholder mapping</h2>
+<table><thead><tr><th>Stakeholder</th><th>Interest</th><th>Potential concern</th></tr></thead><tbody>
+<tr><td>Native speakers</td><td>Continuity and recognition</td><td>Social pressure or exclusion</td></tr><tr><td>Children</td><td>Education and identity</td><td>Access to learning opportunities</td></tr><tr><td>Parents</td><td>Children's future prospects</td><td>Practical education and employment needs</td></tr><tr><td>Older speakers</td><td>Preserving knowledge and tradition</td><td>Loss of transmission</td></tr><tr><td>Teachers</td><td>Effective education</td><td>Training and teaching materials</td></tr><tr><td>Linguists</td><td>Documentation and research</td><td>Limited access and resources</td></tr><tr><td>Government</td><td>Development and inclusion</td><td>Administrative cost and implementation</td></tr><tr><td>Businesses</td><td>Skilled workforce and markets</td><td>Operational cost and demand</td></tr><tr><td>Civil society</td><td>Cultural rights and participation</td><td>Long-term accountability</td></tr></tbody></table>
+</section>
+<section id="concepts"><h2>09. Critical concepts</h2>
+<table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Linguistic imperialism</td><td>Dominant languages exerting power over less dominant languages.</td></tr><tr><td>Language shift</td><td>A community gradually moves to using another language.</td></tr><tr><td>Language death</td><td>A language loses all living speakers.</td></tr><tr><td>Language revitalisation</td><td>Efforts to restore or expand a language's use.</td></tr><tr><td>Language maintenance</td><td>Keeping an existing language in use.</td></tr><tr><td>Assimilation</td><td>A group becomes integrated into a wider culture, potentially changing language practices.</td></tr><tr><td>Cultural hegemony</td><td>A dominant culture's values become treated as normal or superior.</td></tr><tr><td>Linguistic rights</td><td>Rights related to using and maintaining one's language.</td></tr><tr><td>Intergenerational transmission</td><td>Passing a language from one generation to another.</td></tr><tr><td>Cultural commodification</td><td>Turning cultural elements into marketable products.</td></tr></tbody></table>
+</section>
+<section id="policy"><h2>10. Policy evaluation framework</h2>
+<p>Use these questions to assess any language-related policy or intervention:</p>
+<ol><li>Does it increase actual language use, or only documentation?</li><li>Can native speakers participate in decision-making?</li><li>Is the initiative relevant and attractive to younger generations?</li><li>Is it financially and institutionally sustainable?</li><li>Can people in both urban and rural areas benefit?</li><li>Is the language's actual condition measured?</li><li>Could it restrict opportunities to learn other languages?</li><li>Are outcomes evaluated with reliable indicators?</li></ol>
+<div class="callout"><b>Measurement principle:</b> Participation numbers alone are not enough. Children's learning, everyday use and intergenerational transmission are more meaningful indicators of language vitality.</div>
+</section>
+<section id="research"><h2>11. Research and evidence bank</h2>
+<table><thead><tr><th>Source</th><th>What to research</th><th>Link</th></tr></thead><tbody>
+<tr><td>UNESCO</td><td>Language vitality and preservation frameworks.</td><td><a href="https://www.unesco.org/en/decades/indigenous-languages" target="_blank" rel="noopener">Open source ↗</a></td></tr>
+<tr><td>UNESCO framework (2003)</td><td>Nine factors used to assess language vitality.</td><td><a href="https://ich.unesco.org/doc/src/00120-EN.pdf" target="_blank" rel="noopener">Read PDF ↗</a></td></tr>
+<tr><td>World Bank (2020)</td><td>Bangladesh pilot project on community authors and minority-language reading materials.</td><td><a href="https://documents1.worldbank.org/curated/en/512041591936351541/pdf/Bangladesh-Can-Incentives-for-Community-Authors-Reduce-Shortages-in-Minority-Language-Reading-Materials.pdf" target="_blank" rel="noopener">Read report ↗</a></td></tr>
+<tr><td>Digital Archive of Ethnic Languages of Bangladesh</td><td>Language documentation and archive materials.</td><td><a href="https://lob.bangla.gov.bd/" target="_blank" rel="noopener">Open archive ↗</a></td></tr>
+<tr><td>Endangered Languages Project</td><td>Language profiles and community resources.</td><td><a href="https://www.endangeredlanguages.com/" target="_blank" rel="noopener">Open project ↗</a></td></tr>
+<tr><td>Ethnologue</td><td>Language profiles and classification; check methodology and dates.</td><td><a href="https://www.ethnologue.com/" target="_blank" rel="noopener">Open database ↗</a></td></tr>
+</tbody></table>
+<div class="callout"><b>Evidence caution:</b> UNESCO's often-cited estimate that around 40% of approximately 6,700 languages were endangered was published in 2016. Treat it as a historical estimate, not a current count. Verify the date, population, denominator and methodology before using statistics in a speech.</div>
+</section>
+<section id="questions"><h2>12. Critical thinking exercises</h2>
+<p>Prepare your own answers. These are research questions, not pre-written debate arguments.</p>
+<ol><li>What exactly is lost when a language disappears?</li><li>Is language only a communication tool, or also a cultural right?</li><li>If a community chooses not to use its language, what role should outsiders play?</li><li>Who holds responsibility for language continuity: individuals, families, communities or the state?</li><li>What is the difference between preserving a language and forcing people to keep using it?</li><li>How should society weigh linguistic diversity against economic efficiency?</li><li>Why does community ownership matter in preservation work?</li><li>How can the success of a preservation initiative be measured?</li></ol>
+</section>
+<section id="checklist"><h2>13. Preparation checklist</h2>
+<div class="checklist">
+<div><b id="count">0 of 12 completed</b><span class="small"> · Progress is saved in this browser.</span></div>
+<div class="progressline"><div id="progress"></div></div>
+<div id="checks"></div>
+<button onclick="window.print()" style="margin-top:16px">Print / Save as PDF</button>
+</div>
+</section>
+<section id="ap"><h2>14. Preparation strategy for 10-minute AP</h2>
+<table><thead><tr><th>Speaker</th><th>Preparation focus</th></tr></thead><tbody>
+<tr><td>PM / LO</td><td>Context, stakeholders, terminology and framing.</td></tr><tr><td>DPM / DLO</td><td>Comparative analysis, counterfactuals and alternative mechanisms.</td></tr><tr><td>Government Whip</td><td>Principles, practical outcomes and comparative weighing.</td></tr><tr><td>Opposition Whip</td><td>Feasibility, unintended consequences and competing priorities.</td></tr><tr><td>Reply</td><td>Central clash, comparative impact and decisive weighing; no new substantive arguments.</td></tr></tbody></table>
+<div class="card"><b>Three reminders</b><ol><li>Language preservation is more than preserving vocabulary.</li><li>A language's existence and its living everyday use are not the same thing.</li><li>A policy with a good intention is not necessarily effective in implementation.</li></ol></div>
+</section>
+<footer>DEBATIFY PREP · Neutral background research · Verify all statistics and claims against original sources before tournament use.</footer>
+</div></div>
+</main>
+<script>
+const items=[
+"Understand endangered-language classifications",
+"Understand causes of language loss",
+"Understand cultural and psychological significance",
+"Understand relevant economic concepts",
+"Know Bangladesh's linguistic diversity",
+"Understand Māori, Hawaiian and Welsh case studies",
+"Know language-preservation approaches",
+"Understand stakeholder interests",
+"Read the UNESCO language vitality framework",
+"Read the World Bank Bangladesh case study",
+"Know indicators of language vitality",
+"Can evaluate a policy using evidence and comparison"
+];
+const key="debatify-language-prep-checks";
+let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}
+const holder=document.getElementById("checks");
+items.forEach((item,i)=>{
+ const label=document.createElement("label");label.className="checkrow";
+ const input=document.createElement("input");input.type="checkbox";input.checked=saved.includes(i);
+ const span=document.createElement("span");span.textContent=item;
+ input.addEventListener("change",()=>{saved=input.checked?[...saved,i]:saved.filter(x=>x!==i);localStorage.setItem(key,JSON.stringify(saved));update()});
+ label.append(input,span);holder.append(label);
+});
+function update(){document.getElementById("count").textContent=`${saved.length} of ${items.length} completed`;document.getElementById("progress").style.width=`${saved.length/items.length*100}%`}
+update();
+</script>
+</body></html>
